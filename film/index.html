@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- Labb 3.1 – Filma och redigera.  Sirad Ahmed -->
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min film om [FRITIDSINTRESSE] | Labb 3.1</title>
+    <meta name="description" content="Labb 3.1 i Film för webb: en kort film om ett fritidsintresse, med undertexter och reflektion.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#film">Hoppa till filmen</a>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <p class="kurs">Film för webb – Labb 3.1</p>
+            <h1>Min film om <span class="fyll-i">[FRITIDSINTRESSE]</span></h1>
+            <p class="ingress">
+                En film på knappt en minut om <span class="fyll-i">[beskriv intresset med en mening, t.ex. "hur jag spelar gitarr"]</span>.
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- FILMEN -->
+        <section id="film" aria-labelledby="film-rubrik">
+            <h2 id="film-rubrik">Filmen</h2>
+
+            <!-- Byt VIDEO_ID mot id:t från YouTube-länken (det som står efter "v=").
+                 cc_load_policy=1 gör att undertexterna visas direkt. -->
+            <div class="video">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/VIDEO_ID?cc_load_policy=1&amp;cc_lang_pref=sv&amp;rel=0"
+                    title="Film: Min film om [FRITIDSINTRESSE]"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="video-info">
+                Längd: <span class="fyll-i">[0:58]</span> · Undertexter: svenska
+                <span class="fyll-i">[och engelska]</span> (slå på/av med CC-knappen i spelaren) ·
+                <a href="https://www.youtube.com/watch?v=VIDEO_ID">Öppna filmen på YouTube</a>
+            </p>
+
+            <!-- Textversion av filmen: hjälper den som inte kan se eller höra filmen -->
+            <details class="manus">
+                <summary>Läs filmens innehåll som text</summary>
+                <ol>
+                    <li><strong>Försättsblad:</strong> <span class="fyll-i">[t.ex. "Välkommen till min film om gitarrspel!"]</span></li>
+                    <li><strong>Klipp 1:</strong> <span class="fyll-i">[vad syns och vad sägs]</span></li>
+                    <li><strong>Klipp 2:</strong> <span class="fyll-i">[vad syns och vad sägs]</span></li>
+                    <li><strong>Klipp 3:</strong> <span class="fyll-i">[vad syns och vad sägs]</span></li>
+                    <li><strong>Klipp 4:</strong> <span class="fyll-i">[vad syns och vad sägs]</span></li>
+                </ol>
+            </details>
+        </section>
+
+        <!-- FRÅGA 1 -->
+        <section aria-labelledby="slutsatser">
+            <h2 id="slutsatser">Slutsatser – vad gick bra och vad kunde gjorts annorlunda?</h2>
+
+            <h3>Det här gick bra</h3>
+            <p class="fyll-i">
+                [Skriv med egna ord. Tips: var det lätt att klippa ihop klippen? Blev ljudet tydligt?
+                Fungerade det att lägga till undertexter på YouTube?]
+            </p>
+
+            <h3>Det här gick mindre bra</h3>
+            <p class="fyll-i">
+                [T.ex. att det var svårt att få filmen exakt mellan 55 och 60 sekunder, skakig bild,
+                bakgrundsljud, dåligt ljus inomhus …]
+            </p>
+
+            <h3>Det här skulle jag göra annorlunda</h3>
+            <p class="fyll-i">
+                [T.ex. skriva ett manus innan, använda stativ, spela in ljudet med en extern mikrofon,
+                filma fler klipp än jag behöver så att det finns att välja på.]
+            </p>
+        </section>
+
+        <!-- FRÅGA 2 -->
+        <section aria-labelledby="utrustning">
+            <h2 id="utrustning">Utrustning och program</h2>
+
+            <dl class="utrustning">
+                <dt>Kamera</dt>
+                <dd class="fyll-i">[t.ex. iPhone 13, bakre kamera, 1080p 30 bilder/s]</dd>
+
+                <dt>Kringutrustning</dt>
+                <dd class="fyll-i">[t.ex. mobilstativ – eller "inget stativ, filmade för hand"]</dd>
+
+                <dt>Ljud</dt>
+                <dd class="fyll-i">[t.ex. telefonens inbyggda mikrofon / headset / extern mikrofon. Voice over inspelad i …]</dd>
+
+                <dt>Redigering</dt>
+                <dd class="fyll-i">[t.ex. CapCut, Clipchamp, iMovie, DaVinci Resolve eller Shotcut]</dd>
+
+                <dt>Försättsblad</dt>
+                <dd class="fyll-i">[t.ex. gjord i Canva och importerad som stillbild]</dd>
+
+                <dt>Undertexter och publicering</dt>
+                <dd>YouTube Studio – undertexterna är lagda som ett separat textspår (inte inbrända i filmen) och filmen är publicerad som <span class="fyll-i">[offentlig/olistad]</span>.</dd>
+            </dl>
+        </section>
+
+        <!-- FRÅGA 3 -->
+        <section aria-labelledby="tillganglighet">
+            <h2 id="tillganglighet">Är filmen tillgänglig?</h2>
+
+            <h3>Det här har jag gjort</h3>
+            <ul>
+                <li><strong>Undertexter</strong> som externt textspår på YouTube. De kan slås av och på, förstoras och läsas av tittare som inte hör ljudet eller som tittar utan ljud.</li>
+                <li><strong>Textversion</strong> av filmens innehåll på den här sidan, så att den som inte kan se eller höra filmen ändå kan ta del av innehållet.</li>
+                <li><strong>Inbäddad spelare från YouTube</strong> som går att styra med tangentbordet och har knappar för undertexter, hastighet och helskärm.</li>
+                <li>Webbsidan har tydliga rubriker, svenskt språk angivet i koden och en länk som hoppar direkt till filmen.</li>
+            </ul>
+
+            <h3>Det här hade kunnat göra den ännu mer tillgänglig</h3>
+            <ul>
+                <li><strong>Ljudbeskrivning (syntolkning):</strong> en extra ljudversion där det beskrivs vad som syns i bild, för den som har nedsatt syn. Det behövs mest i klipp där det händer saker utan att någon pratar.</li>
+                <li><strong>Beskrivande undertexter:</strong> att också texta ljud som inte är tal, t.ex. <em>[musik]</em> eller <em>[strängar som klingar]</em>, för den som inte hör alls.</li>
+                <li><strong>Fler språk:</strong> om filmen skulle användas på riktigt hade det varit bra att texta på engelska, och gärna på större språk i Sverige som arabiska, somaliska, persiska och finska, beroende på vem filmen riktar sig till.</li>
+                <li><strong>Teckenspråk</strong> i en mindre ruta i bild för döva som har svenskt teckenspråk som förstaspråk.</li>
+                <li>Tydligare ljud, alltså mindre bakgrundsbrus och jämn ljudnivå, så att talet går lätt att uppfatta.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Sirad Ahmed · Film för webb, Mittuniversitetet · 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>

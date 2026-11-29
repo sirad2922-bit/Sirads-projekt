@@ -1,0 +1,167 @@
+/* Labb 3.1 – Filma och redigera.  Sirad Ahmed */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #2a2220;
+    background: #faf7f4;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+p, ul, ol, dl {
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+a {
+    color: #7a3e1d;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Länk som syns när man tabbar in på sidan */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+    background: #fff;
+    padding: 8px 12px;
+    z-index: 10;
+}
+
+/* HEADER */
+header {
+    background: #2a2220;
+    color: #fff;
+    padding: 40px 0 30px;
+}
+
+header .kurs {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+.ingress {
+    font-size: 1.1rem;
+}
+
+/* SEKTIONER */
+main section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px 20px;
+    margin: 24px 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* VIDEO – behåller 16:9 på alla skärmar */
+.video {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    background: #000;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-info {
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* Textversion av filmen */
+.manus {
+    margin-top: 16px;
+    border: 1px solid #e3d9d0;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.manus summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.manus ol {
+    margin-top: 10px;
+}
+
+/* Utrustningslista */
+.utrustning dt {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.utrustning dd {
+    margin-left: 0;
+}
+
+/* Markerar text som ska bytas ut – ta bort klassen när texten är ifylld */
+.fyll-i {
+    background: #fff3b0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0 30px;
+    font-size: 0.9rem;
+    color: #6b5d55;
+}
+
+/* Större skärmar */
+@media (min-width: 768px) {
+    header h1 {
+        font-size: 2.6rem;
+    }
+
+    main section {
+        padding: 30px 32px;
+    }
+}
